@@ -1,6 +1,6 @@
 # Delegated workflow simulator
 
-[Study guide](paper/README.md) · [BibTeX](paper/citation.bib)
+[**Read the author manuscript**](paper/delegated-public.pdf) · [Study guide](paper/README.md) · [BibTeX](paper/citation.bib)
 
 A supervisor can receive two reports from subtasks before it hears that their parent created them. A simple counter can then reach zero while another worker is still running.
 

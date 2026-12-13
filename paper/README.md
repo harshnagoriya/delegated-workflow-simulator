@@ -2,7 +2,7 @@
 
 Harsh Sanjaykumar Nagoriya and Sushma Chowdary Mallampati
 
-Author manuscript, December 2026.
+[Author manuscript](delegated-public.pdf), 7 pages. The public copy omits the contact footnote. The arXiv submission stamp is a temporary tracking number. This copy does not establish an arXiv announcement or journal publication.
 
 ## From an early stop to the full simulation
 
