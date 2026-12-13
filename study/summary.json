@@ -1,0 +1,406 @@
+{
+  "rows": 18432,
+  "decisions": 147456,
+  "clean": {
+    "root": {
+      "n": 1536,
+      "early": 1392,
+      "absent": 0,
+      "unsupported": 1536,
+      "delay": 9.0
+    },
+    "visible": {
+      "n": 1536,
+      "early": 531,
+      "absent": 0,
+      "unsupported": 575,
+      "delay": 38
+    },
+    "quiet4": {
+      "n": 1536,
+      "early": 443,
+      "absent": 0,
+      "unsupported": 477,
+      "delay": 42
+    },
+    "quiet16": {
+      "n": 1536,
+      "early": 242,
+      "absent": 0,
+      "unsupported": 256,
+      "delay": 54.0
+    },
+    "quiet64": {
+      "n": 1536,
+      "early": 0,
+      "absent": 0,
+      "unsupported": 0,
+      "delay": 101.0
+    },
+    "balance": {
+      "n": 1536,
+      "early": 41,
+      "absent": 0,
+      "unsupported": 337,
+      "delay": 36
+    },
+    "prefix": {
+      "n": 1536,
+      "early": 0,
+      "absent": 0,
+      "unsupported": 0,
+      "delay": 37.0
+    },
+    "joined": {
+      "n": 1536,
+      "early": 0,
+      "absent": 0,
+      "unsupported": 0,
+      "delay": 37.0
+    }
+  },
+  "sensitivity": {
+    "0": {
+      "root": {
+        "n": 1536,
+        "early": 1536,
+        "absent": 0,
+        "unsupported": 1536,
+        "delay": null
+      },
+      "visible": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 0.0
+      },
+      "quiet4": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 4.0
+      },
+      "quiet16": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 16.0
+      },
+      "quiet64": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 64.0
+      },
+      "balance": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 0.0
+      },
+      "prefix": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 0.0
+      },
+      "joined": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 0.0
+      }
+    },
+    "12": {
+      "root": {
+        "n": 1536,
+        "early": 1536,
+        "absent": 0,
+        "unsupported": 1536,
+        "delay": null
+      },
+      "visible": {
+        "n": 1536,
+        "early": 614,
+        "absent": 0,
+        "unsupported": 626,
+        "delay": 8.0
+      },
+      "quiet4": {
+        "n": 1536,
+        "early": 433,
+        "absent": 0,
+        "unsupported": 439,
+        "delay": 12
+      },
+      "quiet16": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 24.0
+      },
+      "quiet64": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 72.0
+      },
+      "balance": {
+        "n": 1536,
+        "early": 4,
+        "absent": 0,
+        "unsupported": 43,
+        "delay": 8.0
+      },
+      "prefix": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 8.0
+      },
+      "joined": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 8.0
+      }
+    },
+    "48": {
+      "root": {
+        "n": 1536,
+        "early": 1392,
+        "absent": 0,
+        "unsupported": 1536,
+        "delay": 9.0
+      },
+      "visible": {
+        "n": 1536,
+        "early": 531,
+        "absent": 0,
+        "unsupported": 575,
+        "delay": 38
+      },
+      "quiet4": {
+        "n": 1536,
+        "early": 443,
+        "absent": 0,
+        "unsupported": 477,
+        "delay": 42
+      },
+      "quiet16": {
+        "n": 1536,
+        "early": 242,
+        "absent": 0,
+        "unsupported": 256,
+        "delay": 54.0
+      },
+      "quiet64": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 101.0
+      },
+      "balance": {
+        "n": 1536,
+        "early": 41,
+        "absent": 0,
+        "unsupported": 337,
+        "delay": 36
+      },
+      "prefix": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 37.0
+      },
+      "joined": {
+        "n": 1536,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 37.0
+      }
+    }
+  },
+  "shape": {
+    "chain": {
+      "visible": {
+        "n": 384,
+        "early": 376,
+        "absent": 0,
+        "unsupported": 378,
+        "delay": 24.5
+      },
+      "balance": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 186,
+        "delay": 23.0
+      },
+      "joined": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 30.0
+      }
+    },
+    "star": {
+      "visible": {
+        "n": 384,
+        "early": 6,
+        "absent": 0,
+        "unsupported": 7,
+        "delay": 40.0
+      },
+      "balance": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 40.0
+      },
+      "joined": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 40.0
+      }
+    },
+    "binary": {
+      "visible": {
+        "n": 384,
+        "early": 92,
+        "absent": 0,
+        "unsupported": 95,
+        "delay": 39.0
+      },
+      "balance": {
+        "n": 384,
+        "early": 6,
+        "absent": 0,
+        "unsupported": 38,
+        "delay": 39.0
+      },
+      "joined": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 39.0
+      }
+    },
+    "recursive": {
+      "visible": {
+        "n": 384,
+        "early": 57,
+        "absent": 0,
+        "unsupported": 95,
+        "delay": 34
+      },
+      "balance": {
+        "n": 384,
+        "early": 35,
+        "absent": 0,
+        "unsupported": 113,
+        "delay": 33
+      },
+      "joined": {
+        "n": 384,
+        "early": 0,
+        "absent": 0,
+        "unsupported": 0,
+        "delay": 35.0
+      }
+    }
+  },
+  "loss": {
+    "15/0": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 168,
+        "unsupported": 0,
+        "delay": 38.0
+      },
+      "packets": 32.54296875
+    },
+    "15/1": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 8,
+        "unsupported": 0,
+        "delay": 41.0
+      },
+      "packets": 47.14453125
+    },
+    "63/0": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 456,
+        "unsupported": 0,
+        "delay": 37.0
+      },
+      "packets": 136.625
+    },
+    "63/1": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 34,
+        "unsupported": 0,
+        "delay": 51.0
+      },
+      "packets": 197.734375
+    },
+    "255/0": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 512,
+        "unsupported": 0,
+        "delay": null
+      },
+      "packets": 551.85546875
+    },
+    "255/1": {
+      "cert": {
+        "n": 512,
+        "early": 0,
+        "absent": 118,
+        "unsupported": 0,
+        "delay": 52.0
+      },
+      "packets": 799.24609375
+    }
+  },
+  "paired": [
+    2.669270833333333,
+    1.7578124999999998,
+    3.645833333333333
+  ],
+  "visible_quiet": [
+    18.815104166666664,
+    16.471354166666664,
+    21.158854166666664
+  ],
+  "total_events": 5474052,
+  "joined_early": 0
+}

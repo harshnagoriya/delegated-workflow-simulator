@@ -1,0 +1,7 @@
+size,trees,orders,orders_with_premature_balance_evidence
+1,1,1,0
+2,1,2,0
+3,2,12,2
+4,6,144,38
+5,24,2880,956
+6,120,86400,33116

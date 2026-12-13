@@ -1,0 +1,781 @@
+run,mode,event,kind,id,parent,degree,unfinished_registered_tasks
+0,in_order,0,open,0,-1,0,0
+0,in_order,1,open,1,0,0,0 1
+0,in_order,2,open,2,0,0,0 1 2
+0,in_order,3,close,0,-1,2,1 2
+0,in_order,4,open,3,1,0,1 2 3
+0,in_order,5,open,4,1,0,1 2 3 4
+0,in_order,6,close,1,0,2,2 3 4
+0,in_order,7,close,3,1,0,2 4
+0,in_order,8,close,4,1,0,2
+0,in_order,9,close,2,0,0,
+1,in_order,0,open,0,-1,0,0
+1,in_order,1,open,1,0,0,0 1
+1,in_order,2,open,2,0,0,0 1 2
+1,in_order,3,close,0,-1,2,1 2
+1,in_order,4,open,3,1,0,1 2 3
+1,in_order,5,open,4,1,0,1 2 3 4
+1,in_order,6,close,1,0,2,2 3 4
+1,in_order,7,close,3,1,0,2 4
+1,in_order,8,close,4,1,0,2
+1,in_order,9,close,2,0,0,
+2,in_order,0,open,0,-1,0,0
+2,in_order,1,open,1,0,0,0 1
+2,in_order,2,open,2,0,0,0 1 2
+2,in_order,3,close,0,-1,2,1 2
+2,in_order,4,open,3,1,0,1 2 3
+2,in_order,5,open,4,1,0,1 2 3 4
+2,in_order,6,close,1,0,2,2 3 4
+2,in_order,7,close,3,1,0,2 4
+2,in_order,8,close,4,1,0,2
+2,in_order,9,close,2,0,0,
+3,in_order,0,open,0,-1,0,0
+3,in_order,1,open,1,0,0,0 1
+3,in_order,2,open,2,0,0,0 1 2
+3,in_order,3,close,0,-1,2,1 2
+3,in_order,4,open,3,1,0,1 2 3
+3,in_order,5,open,4,1,0,1 2 3 4
+3,in_order,6,close,1,0,2,2 3 4
+3,in_order,7,close,3,1,0,2 4
+3,in_order,8,close,4,1,0,2
+3,in_order,9,close,2,0,0,
+4,in_order,0,open,0,-1,0,0
+4,in_order,1,open,1,0,0,0 1
+4,in_order,2,open,2,0,0,0 1 2
+4,in_order,3,close,0,-1,2,1 2
+4,in_order,4,open,3,1,0,1 2 3
+4,in_order,5,open,4,1,0,1 2 3 4
+4,in_order,6,close,1,0,2,2 3 4
+4,in_order,7,close,3,1,0,2 4
+4,in_order,8,close,4,1,0,2
+4,in_order,9,close,2,0,0,
+5,in_order,0,open,0,-1,0,0
+5,in_order,1,open,1,0,0,0 1
+5,in_order,2,open,2,0,0,0 1 2
+5,in_order,3,close,0,-1,2,1 2
+5,in_order,4,open,3,1,0,1 2 3
+5,in_order,5,open,4,1,0,1 2 3 4
+5,in_order,6,close,1,0,2,2 3 4
+5,in_order,7,close,3,1,0,2 4
+5,in_order,8,close,4,1,0,2
+5,in_order,9,close,2,0,0,
+6,in_order,0,open,0,-1,0,0
+6,in_order,1,open,1,0,0,0 1
+6,in_order,2,open,2,0,0,0 1 2
+6,in_order,3,close,0,-1,2,1 2
+6,in_order,4,open,3,1,0,1 2 3
+6,in_order,5,open,4,1,0,1 2 3 4
+6,in_order,6,close,1,0,2,2 3 4
+6,in_order,7,close,3,1,0,2 4
+6,in_order,8,close,4,1,0,2
+6,in_order,9,close,2,0,0,
+7,in_order,0,open,0,-1,0,0
+7,in_order,1,open,1,0,0,0 1
+7,in_order,2,open,2,0,0,0 1 2
+7,in_order,3,close,0,-1,2,1 2
+7,in_order,4,open,3,1,0,1 2 3
+7,in_order,5,open,4,1,0,1 2 3 4
+7,in_order,6,close,1,0,2,2 3 4
+7,in_order,7,close,3,1,0,2 4
+7,in_order,8,close,4,1,0,2
+7,in_order,9,close,2,0,0,
+8,in_order,0,open,0,-1,0,0
+8,in_order,1,open,1,0,0,0 1
+8,in_order,2,open,2,0,0,0 1 2
+8,in_order,3,close,0,-1,2,1 2
+8,in_order,4,open,3,1,0,1 2 3
+8,in_order,5,open,4,1,0,1 2 3 4
+8,in_order,6,close,1,0,2,2 3 4
+8,in_order,7,close,3,1,0,2 4
+8,in_order,8,close,4,1,0,2
+8,in_order,9,close,2,0,0,
+9,in_order,0,open,0,-1,0,0
+9,in_order,1,open,1,0,0,0 1
+9,in_order,2,open,2,0,0,0 1 2
+9,in_order,3,close,0,-1,2,1 2
+9,in_order,4,open,3,1,0,1 2 3
+9,in_order,5,open,4,1,0,1 2 3 4
+9,in_order,6,close,1,0,2,2 3 4
+9,in_order,7,close,3,1,0,2 4
+9,in_order,8,close,4,1,0,2
+9,in_order,9,close,2,0,0,
+10,in_order,0,open,0,-1,0,0
+10,in_order,1,open,1,0,0,0 1
+10,in_order,2,open,2,0,0,0 1 2
+10,in_order,3,close,0,-1,2,1 2
+10,in_order,4,open,3,1,0,1 2 3
+10,in_order,5,open,4,1,0,1 2 3 4
+10,in_order,6,close,1,0,2,2 3 4
+10,in_order,7,close,3,1,0,2 4
+10,in_order,8,close,4,1,0,2
+10,in_order,9,close,2,0,0,
+11,in_order,0,open,0,-1,0,0
+11,in_order,1,open,1,0,0,0 1
+11,in_order,2,open,2,0,0,0 1 2
+11,in_order,3,close,0,-1,2,1 2
+11,in_order,4,open,3,1,0,1 2 3
+11,in_order,5,open,4,1,0,1 2 3 4
+11,in_order,6,close,1,0,2,2 3 4
+11,in_order,7,close,3,1,0,2 4
+11,in_order,8,close,4,1,0,2
+11,in_order,9,close,2,0,0,
+12,in_order,0,open,0,-1,0,0
+12,in_order,1,open,1,0,0,0 1
+12,in_order,2,open,2,0,0,0 1 2
+12,in_order,3,close,0,-1,2,1 2
+12,in_order,4,open,3,1,0,1 2 3
+12,in_order,5,open,4,1,0,1 2 3 4
+12,in_order,6,close,1,0,2,2 3 4
+12,in_order,7,close,3,1,0,2 4
+12,in_order,8,close,4,1,0,2
+12,in_order,9,close,2,0,0,
+13,in_order,0,open,0,-1,0,0
+13,in_order,1,open,1,0,0,0 1
+13,in_order,2,open,2,0,0,0 1 2
+13,in_order,3,close,0,-1,2,1 2
+13,in_order,4,open,3,1,0,1 2 3
+13,in_order,5,open,4,1,0,1 2 3 4
+13,in_order,6,close,1,0,2,2 3 4
+13,in_order,7,close,3,1,0,2 4
+13,in_order,8,close,4,1,0,2
+13,in_order,9,close,2,0,0,
+14,in_order,0,open,0,-1,0,0
+14,in_order,1,open,1,0,0,0 1
+14,in_order,2,open,2,0,0,0 1 2
+14,in_order,3,close,0,-1,2,1 2
+14,in_order,4,open,3,1,0,1 2 3
+14,in_order,5,open,4,1,0,1 2 3 4
+14,in_order,6,close,1,0,2,2 3 4
+14,in_order,7,close,3,1,0,2 4
+14,in_order,8,close,4,1,0,2
+14,in_order,9,close,2,0,0,
+15,in_order,0,open,0,-1,0,0
+15,in_order,1,open,1,0,0,0 1
+15,in_order,2,open,2,0,0,0 1 2
+15,in_order,3,close,0,-1,2,1 2
+15,in_order,4,open,3,1,0,1 2 3
+15,in_order,5,open,4,1,0,1 2 3 4
+15,in_order,6,close,1,0,2,2 3 4
+15,in_order,7,close,3,1,0,2 4
+15,in_order,8,close,4,1,0,2
+15,in_order,9,close,2,0,0,
+16,in_order,0,open,0,-1,0,0
+16,in_order,1,open,1,0,0,0 1
+16,in_order,2,open,2,0,0,0 1 2
+16,in_order,3,close,0,-1,2,1 2
+16,in_order,4,open,3,1,0,1 2 3
+16,in_order,5,open,4,1,0,1 2 3 4
+16,in_order,6,close,1,0,2,2 3 4
+16,in_order,7,close,3,1,0,2 4
+16,in_order,8,close,4,1,0,2
+16,in_order,9,close,2,0,0,
+17,in_order,0,open,0,-1,0,0
+17,in_order,1,open,1,0,0,0 1
+17,in_order,2,open,2,0,0,0 1 2
+17,in_order,3,close,0,-1,2,1 2
+17,in_order,4,open,3,1,0,1 2 3
+17,in_order,5,open,4,1,0,1 2 3 4
+17,in_order,6,close,1,0,2,2 3 4
+17,in_order,7,close,3,1,0,2 4
+17,in_order,8,close,4,1,0,2
+17,in_order,9,close,2,0,0,
+18,in_order,0,open,0,-1,0,0
+18,in_order,1,open,1,0,0,0 1
+18,in_order,2,open,2,0,0,0 1 2
+18,in_order,3,close,0,-1,2,1 2
+18,in_order,4,open,3,1,0,1 2 3
+18,in_order,5,open,4,1,0,1 2 3 4
+18,in_order,6,close,1,0,2,2 3 4
+18,in_order,7,close,3,1,0,2 4
+18,in_order,8,close,4,1,0,2
+18,in_order,9,close,2,0,0,
+19,in_order,0,open,0,-1,0,0
+19,in_order,1,open,1,0,0,0 1
+19,in_order,2,open,2,0,0,0 1 2
+19,in_order,3,close,0,-1,2,1 2
+19,in_order,4,open,3,1,0,1 2 3
+19,in_order,5,open,4,1,0,1 2 3 4
+19,in_order,6,close,1,0,2,2 3 4
+19,in_order,7,close,3,1,0,2 4
+19,in_order,8,close,4,1,0,2
+19,in_order,9,close,2,0,0,
+0,hold_parent,0,open,0,-1,0,0
+0,hold_parent,1,open,1,0,0,0 1
+0,hold_parent,2,open,2,0,0,0 1 2
+0,hold_parent,3,close,0,-1,2,1 2
+0,hold_parent,4,open,3,1,0,1 2 3
+0,hold_parent,5,open,4,1,0,1 2 3 4
+0,hold_parent,6,close,3,1,0,2 4
+0,hold_parent,7,close,4,1,0,2
+0,hold_parent,8,close,1,0,2,2
+0,hold_parent,9,close,2,0,0,
+1,hold_parent,0,open,0,-1,0,0
+1,hold_parent,1,open,1,0,0,0 1
+1,hold_parent,2,open,2,0,0,0 1 2
+1,hold_parent,3,close,0,-1,2,1 2
+1,hold_parent,4,open,3,1,0,1 2 3
+1,hold_parent,5,open,4,1,0,1 2 3 4
+1,hold_parent,6,close,3,1,0,2 4
+1,hold_parent,7,close,4,1,0,2
+1,hold_parent,8,close,1,0,2,2
+1,hold_parent,9,close,2,0,0,
+2,hold_parent,0,open,0,-1,0,0
+2,hold_parent,1,open,1,0,0,0 1
+2,hold_parent,2,open,2,0,0,0 1 2
+2,hold_parent,3,close,0,-1,2,1 2
+2,hold_parent,4,open,3,1,0,1 2 3
+2,hold_parent,5,open,4,1,0,1 2 3 4
+2,hold_parent,6,close,3,1,0,2 4
+2,hold_parent,7,close,4,1,0,2
+2,hold_parent,8,close,1,0,2,2
+2,hold_parent,9,close,2,0,0,
+3,hold_parent,0,open,0,-1,0,0
+3,hold_parent,1,open,1,0,0,0 1
+3,hold_parent,2,open,2,0,0,0 1 2
+3,hold_parent,3,close,0,-1,2,1 2
+3,hold_parent,4,open,3,1,0,1 2 3
+3,hold_parent,5,open,4,1,0,1 2 3 4
+3,hold_parent,6,close,3,1,0,2 4
+3,hold_parent,7,close,4,1,0,2
+3,hold_parent,8,close,1,0,2,2
+3,hold_parent,9,close,2,0,0,
+4,hold_parent,0,open,0,-1,0,0
+4,hold_parent,1,open,1,0,0,0 1
+4,hold_parent,2,open,2,0,0,0 1 2
+4,hold_parent,3,close,0,-1,2,1 2
+4,hold_parent,4,open,3,1,0,1 2 3
+4,hold_parent,5,open,4,1,0,1 2 3 4
+4,hold_parent,6,close,3,1,0,2 4
+4,hold_parent,7,close,4,1,0,2
+4,hold_parent,8,close,1,0,2,2
+4,hold_parent,9,close,2,0,0,
+5,hold_parent,0,open,0,-1,0,0
+5,hold_parent,1,open,1,0,0,0 1
+5,hold_parent,2,open,2,0,0,0 1 2
+5,hold_parent,3,close,0,-1,2,1 2
+5,hold_parent,4,open,3,1,0,1 2 3
+5,hold_parent,5,open,4,1,0,1 2 3 4
+5,hold_parent,6,close,3,1,0,2 4
+5,hold_parent,7,close,4,1,0,2
+5,hold_parent,8,close,1,0,2,2
+5,hold_parent,9,close,2,0,0,
+6,hold_parent,0,open,0,-1,0,0
+6,hold_parent,1,open,1,0,0,0 1
+6,hold_parent,2,open,2,0,0,0 1 2
+6,hold_parent,3,close,0,-1,2,1 2
+6,hold_parent,4,open,3,1,0,1 2 3
+6,hold_parent,5,open,4,1,0,1 2 3 4
+6,hold_parent,6,close,3,1,0,2 4
+6,hold_parent,7,close,4,1,0,2
+6,hold_parent,8,close,1,0,2,2
+6,hold_parent,9,close,2,0,0,
+7,hold_parent,0,open,0,-1,0,0
+7,hold_parent,1,open,1,0,0,0 1
+7,hold_parent,2,open,2,0,0,0 1 2
+7,hold_parent,3,close,0,-1,2,1 2
+7,hold_parent,4,open,3,1,0,1 2 3
+7,hold_parent,5,open,4,1,0,1 2 3 4
+7,hold_parent,6,close,3,1,0,2 4
+7,hold_parent,7,close,4,1,0,2
+7,hold_parent,8,close,1,0,2,2
+7,hold_parent,9,close,2,0,0,
+8,hold_parent,0,open,0,-1,0,0
+8,hold_parent,1,open,1,0,0,0 1
+8,hold_parent,2,open,2,0,0,0 1 2
+8,hold_parent,3,close,0,-1,2,1 2
+8,hold_parent,4,open,3,1,0,1 2 3
+8,hold_parent,5,open,4,1,0,1 2 3 4
+8,hold_parent,6,close,3,1,0,2 4
+8,hold_parent,7,close,4,1,0,2
+8,hold_parent,8,close,1,0,2,2
+8,hold_parent,9,close,2,0,0,
+9,hold_parent,0,open,0,-1,0,0
+9,hold_parent,1,open,1,0,0,0 1
+9,hold_parent,2,open,2,0,0,0 1 2
+9,hold_parent,3,close,0,-1,2,1 2
+9,hold_parent,4,open,3,1,0,1 2 3
+9,hold_parent,5,open,4,1,0,1 2 3 4
+9,hold_parent,6,close,3,1,0,2 4
+9,hold_parent,7,close,4,1,0,2
+9,hold_parent,8,close,1,0,2,2
+9,hold_parent,9,close,2,0,0,
+10,hold_parent,0,open,0,-1,0,0
+10,hold_parent,1,open,1,0,0,0 1
+10,hold_parent,2,open,2,0,0,0 1 2
+10,hold_parent,3,close,0,-1,2,1 2
+10,hold_parent,4,open,3,1,0,1 2 3
+10,hold_parent,5,open,4,1,0,1 2 3 4
+10,hold_parent,6,close,3,1,0,2 4
+10,hold_parent,7,close,4,1,0,2
+10,hold_parent,8,close,1,0,2,2
+10,hold_parent,9,close,2,0,0,
+11,hold_parent,0,open,0,-1,0,0
+11,hold_parent,1,open,1,0,0,0 1
+11,hold_parent,2,open,2,0,0,0 1 2
+11,hold_parent,3,close,0,-1,2,1 2
+11,hold_parent,4,open,3,1,0,1 2 3
+11,hold_parent,5,open,4,1,0,1 2 3 4
+11,hold_parent,6,close,3,1,0,2 4
+11,hold_parent,7,close,4,1,0,2
+11,hold_parent,8,close,1,0,2,2
+11,hold_parent,9,close,2,0,0,
+12,hold_parent,0,open,0,-1,0,0
+12,hold_parent,1,open,1,0,0,0 1
+12,hold_parent,2,open,2,0,0,0 1 2
+12,hold_parent,3,close,0,-1,2,1 2
+12,hold_parent,4,open,3,1,0,1 2 3
+12,hold_parent,5,open,4,1,0,1 2 3 4
+12,hold_parent,6,close,3,1,0,2 4
+12,hold_parent,7,close,4,1,0,2
+12,hold_parent,8,close,1,0,2,2
+12,hold_parent,9,close,2,0,0,
+13,hold_parent,0,open,0,-1,0,0
+13,hold_parent,1,open,1,0,0,0 1
+13,hold_parent,2,open,2,0,0,0 1 2
+13,hold_parent,3,close,0,-1,2,1 2
+13,hold_parent,4,open,3,1,0,1 2 3
+13,hold_parent,5,open,4,1,0,1 2 3 4
+13,hold_parent,6,close,3,1,0,2 4
+13,hold_parent,7,close,4,1,0,2
+13,hold_parent,8,close,1,0,2,2
+13,hold_parent,9,close,2,0,0,
+14,hold_parent,0,open,0,-1,0,0
+14,hold_parent,1,open,1,0,0,0 1
+14,hold_parent,2,open,2,0,0,0 1 2
+14,hold_parent,3,close,0,-1,2,1 2
+14,hold_parent,4,open,3,1,0,1 2 3
+14,hold_parent,5,open,4,1,0,1 2 3 4
+14,hold_parent,6,close,3,1,0,2 4
+14,hold_parent,7,close,4,1,0,2
+14,hold_parent,8,close,1,0,2,2
+14,hold_parent,9,close,2,0,0,
+15,hold_parent,0,open,0,-1,0,0
+15,hold_parent,1,open,1,0,0,0 1
+15,hold_parent,2,open,2,0,0,0 1 2
+15,hold_parent,3,close,0,-1,2,1 2
+15,hold_parent,4,open,3,1,0,1 2 3
+15,hold_parent,5,open,4,1,0,1 2 3 4
+15,hold_parent,6,close,3,1,0,2 4
+15,hold_parent,7,close,4,1,0,2
+15,hold_parent,8,close,1,0,2,2
+15,hold_parent,9,close,2,0,0,
+16,hold_parent,0,open,0,-1,0,0
+16,hold_parent,1,open,1,0,0,0 1
+16,hold_parent,2,open,2,0,0,0 1 2
+16,hold_parent,3,close,0,-1,2,1 2
+16,hold_parent,4,open,3,1,0,1 2 3
+16,hold_parent,5,open,4,1,0,1 2 3 4
+16,hold_parent,6,close,3,1,0,2 4
+16,hold_parent,7,close,4,1,0,2
+16,hold_parent,8,close,1,0,2,2
+16,hold_parent,9,close,2,0,0,
+17,hold_parent,0,open,0,-1,0,0
+17,hold_parent,1,open,1,0,0,0 1
+17,hold_parent,2,open,2,0,0,0 1 2
+17,hold_parent,3,close,0,-1,2,1 2
+17,hold_parent,4,open,3,1,0,1 2 3
+17,hold_parent,5,open,4,1,0,1 2 3 4
+17,hold_parent,6,close,3,1,0,2 4
+17,hold_parent,7,close,4,1,0,2
+17,hold_parent,8,close,1,0,2,2
+17,hold_parent,9,close,2,0,0,
+18,hold_parent,0,open,0,-1,0,0
+18,hold_parent,1,open,1,0,0,0 1
+18,hold_parent,2,open,2,0,0,0 1 2
+18,hold_parent,3,close,0,-1,2,1 2
+18,hold_parent,4,open,3,1,0,1 2 3
+18,hold_parent,5,open,4,1,0,1 2 3 4
+18,hold_parent,6,close,3,1,0,2 4
+18,hold_parent,7,close,4,1,0,2
+18,hold_parent,8,close,1,0,2,2
+18,hold_parent,9,close,2,0,0,
+19,hold_parent,0,open,0,-1,0,0
+19,hold_parent,1,open,1,0,0,0 1
+19,hold_parent,2,open,2,0,0,0 1 2
+19,hold_parent,3,close,0,-1,2,1 2
+19,hold_parent,4,open,3,1,0,1 2 3
+19,hold_parent,5,open,4,1,0,1 2 3 4
+19,hold_parent,6,close,3,1,0,2 4
+19,hold_parent,7,close,4,1,0,2
+19,hold_parent,8,close,1,0,2,2
+19,hold_parent,9,close,2,0,0,
+0,lose_parent,0,open,0,-1,0,0
+0,lose_parent,1,open,1,0,0,0 1
+0,lose_parent,2,open,2,0,0,0 1 2
+0,lose_parent,3,close,0,-1,2,1 2
+0,lose_parent,4,open,3,1,0,1 2 3
+0,lose_parent,5,open,4,1,0,1 2 3 4
+0,lose_parent,6,close,3,1,0,2 4
+0,lose_parent,7,close,4,1,0,2
+0,lose_parent,8,close,2,0,0,
+1,lose_parent,0,open,0,-1,0,0
+1,lose_parent,1,open,1,0,0,0 1
+1,lose_parent,2,open,2,0,0,0 1 2
+1,lose_parent,3,close,0,-1,2,1 2
+1,lose_parent,4,open,3,1,0,1 2 3
+1,lose_parent,5,open,4,1,0,1 2 3 4
+1,lose_parent,6,close,3,1,0,2 4
+1,lose_parent,7,close,4,1,0,2
+1,lose_parent,8,close,2,0,0,
+2,lose_parent,0,open,0,-1,0,0
+2,lose_parent,1,open,1,0,0,0 1
+2,lose_parent,2,open,2,0,0,0 1 2
+2,lose_parent,3,close,0,-1,2,1 2
+2,lose_parent,4,open,3,1,0,1 2 3
+2,lose_parent,5,open,4,1,0,1 2 3 4
+2,lose_parent,6,close,3,1,0,2 4
+2,lose_parent,7,close,4,1,0,2
+2,lose_parent,8,close,2,0,0,
+3,lose_parent,0,open,0,-1,0,0
+3,lose_parent,1,open,1,0,0,0 1
+3,lose_parent,2,open,2,0,0,0 1 2
+3,lose_parent,3,close,0,-1,2,1 2
+3,lose_parent,4,open,3,1,0,1 2 3
+3,lose_parent,5,open,4,1,0,1 2 3 4
+3,lose_parent,6,close,3,1,0,2 4
+3,lose_parent,7,close,4,1,0,2
+3,lose_parent,8,close,2,0,0,
+4,lose_parent,0,open,0,-1,0,0
+4,lose_parent,1,open,1,0,0,0 1
+4,lose_parent,2,open,2,0,0,0 1 2
+4,lose_parent,3,close,0,-1,2,1 2
+4,lose_parent,4,open,3,1,0,1 2 3
+4,lose_parent,5,open,4,1,0,1 2 3 4
+4,lose_parent,6,close,3,1,0,2 4
+4,lose_parent,7,close,4,1,0,2
+4,lose_parent,8,close,2,0,0,
+5,lose_parent,0,open,0,-1,0,0
+5,lose_parent,1,open,1,0,0,0 1
+5,lose_parent,2,open,2,0,0,0 1 2
+5,lose_parent,3,close,0,-1,2,1 2
+5,lose_parent,4,open,3,1,0,1 2 3
+5,lose_parent,5,open,4,1,0,1 2 3 4
+5,lose_parent,6,close,3,1,0,2 4
+5,lose_parent,7,close,4,1,0,2
+5,lose_parent,8,close,2,0,0,
+6,lose_parent,0,open,0,-1,0,0
+6,lose_parent,1,open,1,0,0,0 1
+6,lose_parent,2,open,2,0,0,0 1 2
+6,lose_parent,3,close,0,-1,2,1 2
+6,lose_parent,4,open,3,1,0,1 2 3
+6,lose_parent,5,open,4,1,0,1 2 3 4
+6,lose_parent,6,close,3,1,0,2 4
+6,lose_parent,7,close,4,1,0,2
+6,lose_parent,8,close,2,0,0,
+7,lose_parent,0,open,0,-1,0,0
+7,lose_parent,1,open,1,0,0,0 1
+7,lose_parent,2,open,2,0,0,0 1 2
+7,lose_parent,3,close,0,-1,2,1 2
+7,lose_parent,4,open,3,1,0,1 2 3
+7,lose_parent,5,open,4,1,0,1 2 3 4
+7,lose_parent,6,close,3,1,0,2 4
+7,lose_parent,7,close,4,1,0,2
+7,lose_parent,8,close,2,0,0,
+8,lose_parent,0,open,0,-1,0,0
+8,lose_parent,1,open,1,0,0,0 1
+8,lose_parent,2,open,2,0,0,0 1 2
+8,lose_parent,3,close,0,-1,2,1 2
+8,lose_parent,4,open,3,1,0,1 2 3
+8,lose_parent,5,open,4,1,0,1 2 3 4
+8,lose_parent,6,close,3,1,0,2 4
+8,lose_parent,7,close,4,1,0,2
+8,lose_parent,8,close,2,0,0,
+9,lose_parent,0,open,0,-1,0,0
+9,lose_parent,1,open,1,0,0,0 1
+9,lose_parent,2,open,2,0,0,0 1 2
+9,lose_parent,3,close,0,-1,2,1 2
+9,lose_parent,4,open,3,1,0,1 2 3
+9,lose_parent,5,open,4,1,0,1 2 3 4
+9,lose_parent,6,close,3,1,0,2 4
+9,lose_parent,7,close,4,1,0,2
+9,lose_parent,8,close,2,0,0,
+10,lose_parent,0,open,0,-1,0,0
+10,lose_parent,1,open,1,0,0,0 1
+10,lose_parent,2,open,2,0,0,0 1 2
+10,lose_parent,3,close,0,-1,2,1 2
+10,lose_parent,4,open,3,1,0,1 2 3
+10,lose_parent,5,open,4,1,0,1 2 3 4
+10,lose_parent,6,close,3,1,0,2 4
+10,lose_parent,7,close,4,1,0,2
+10,lose_parent,8,close,2,0,0,
+11,lose_parent,0,open,0,-1,0,0
+11,lose_parent,1,open,1,0,0,0 1
+11,lose_parent,2,open,2,0,0,0 1 2
+11,lose_parent,3,close,0,-1,2,1 2
+11,lose_parent,4,open,3,1,0,1 2 3
+11,lose_parent,5,open,4,1,0,1 2 3 4
+11,lose_parent,6,close,3,1,0,2 4
+11,lose_parent,7,close,4,1,0,2
+11,lose_parent,8,close,2,0,0,
+12,lose_parent,0,open,0,-1,0,0
+12,lose_parent,1,open,1,0,0,0 1
+12,lose_parent,2,open,2,0,0,0 1 2
+12,lose_parent,3,close,0,-1,2,1 2
+12,lose_parent,4,open,3,1,0,1 2 3
+12,lose_parent,5,open,4,1,0,1 2 3 4
+12,lose_parent,6,close,3,1,0,2 4
+12,lose_parent,7,close,4,1,0,2
+12,lose_parent,8,close,2,0,0,
+13,lose_parent,0,open,0,-1,0,0
+13,lose_parent,1,open,1,0,0,0 1
+13,lose_parent,2,open,2,0,0,0 1 2
+13,lose_parent,3,close,0,-1,2,1 2
+13,lose_parent,4,open,3,1,0,1 2 3
+13,lose_parent,5,open,4,1,0,1 2 3 4
+13,lose_parent,6,close,3,1,0,2 4
+13,lose_parent,7,close,4,1,0,2
+13,lose_parent,8,close,2,0,0,
+14,lose_parent,0,open,0,-1,0,0
+14,lose_parent,1,open,1,0,0,0 1
+14,lose_parent,2,open,2,0,0,0 1 2
+14,lose_parent,3,close,0,-1,2,1 2
+14,lose_parent,4,open,3,1,0,1 2 3
+14,lose_parent,5,open,4,1,0,1 2 3 4
+14,lose_parent,6,close,3,1,0,2 4
+14,lose_parent,7,close,4,1,0,2
+14,lose_parent,8,close,2,0,0,
+15,lose_parent,0,open,0,-1,0,0
+15,lose_parent,1,open,1,0,0,0 1
+15,lose_parent,2,open,2,0,0,0 1 2
+15,lose_parent,3,close,0,-1,2,1 2
+15,lose_parent,4,open,3,1,0,1 2 3
+15,lose_parent,5,open,4,1,0,1 2 3 4
+15,lose_parent,6,close,3,1,0,2 4
+15,lose_parent,7,close,4,1,0,2
+15,lose_parent,8,close,2,0,0,
+16,lose_parent,0,open,0,-1,0,0
+16,lose_parent,1,open,1,0,0,0 1
+16,lose_parent,2,open,2,0,0,0 1 2
+16,lose_parent,3,close,0,-1,2,1 2
+16,lose_parent,4,open,3,1,0,1 2 3
+16,lose_parent,5,open,4,1,0,1 2 3 4
+16,lose_parent,6,close,3,1,0,2 4
+16,lose_parent,7,close,4,1,0,2
+16,lose_parent,8,close,2,0,0,
+17,lose_parent,0,open,0,-1,0,0
+17,lose_parent,1,open,1,0,0,0 1
+17,lose_parent,2,open,2,0,0,0 1 2
+17,lose_parent,3,close,0,-1,2,1 2
+17,lose_parent,4,open,3,1,0,1 2 3
+17,lose_parent,5,open,4,1,0,1 2 3 4
+17,lose_parent,6,close,3,1,0,2 4
+17,lose_parent,7,close,4,1,0,2
+17,lose_parent,8,close,2,0,0,
+18,lose_parent,0,open,0,-1,0,0
+18,lose_parent,1,open,1,0,0,0 1
+18,lose_parent,2,open,2,0,0,0 1 2
+18,lose_parent,3,close,0,-1,2,1 2
+18,lose_parent,4,open,3,1,0,1 2 3
+18,lose_parent,5,open,4,1,0,1 2 3 4
+18,lose_parent,6,close,3,1,0,2 4
+18,lose_parent,7,close,4,1,0,2
+18,lose_parent,8,close,2,0,0,
+19,lose_parent,0,open,0,-1,0,0
+19,lose_parent,1,open,1,0,0,0 1
+19,lose_parent,2,open,2,0,0,0 1 2
+19,lose_parent,3,close,0,-1,2,1 2
+19,lose_parent,4,open,3,1,0,1 2 3
+19,lose_parent,5,open,4,1,0,1 2 3 4
+19,lose_parent,6,close,3,1,0,2 4
+19,lose_parent,7,close,4,1,0,2
+19,lose_parent,8,close,2,0,0,
+0,redeliver_parent,0,open,0,-1,0,0
+0,redeliver_parent,1,open,1,0,0,0 1
+0,redeliver_parent,2,open,2,0,0,0 1 2
+0,redeliver_parent,3,close,0,-1,2,1 2
+0,redeliver_parent,4,open,3,1,0,1 2 3
+0,redeliver_parent,5,open,4,1,0,1 2 3 4
+0,redeliver_parent,6,close,3,1,0,2 4
+0,redeliver_parent,7,close,4,1,0,2
+0,redeliver_parent,8,close,2,0,0,
+0,redeliver_parent,9,close,1,0,2,
+1,redeliver_parent,0,open,0,-1,0,0
+1,redeliver_parent,1,open,1,0,0,0 1
+1,redeliver_parent,2,open,2,0,0,0 1 2
+1,redeliver_parent,3,close,0,-1,2,1 2
+1,redeliver_parent,4,open,3,1,0,1 2 3
+1,redeliver_parent,5,open,4,1,0,1 2 3 4
+1,redeliver_parent,6,close,3,1,0,2 4
+1,redeliver_parent,7,close,4,1,0,2
+1,redeliver_parent,8,close,2,0,0,
+1,redeliver_parent,9,close,1,0,2,
+2,redeliver_parent,0,open,0,-1,0,0
+2,redeliver_parent,1,open,1,0,0,0 1
+2,redeliver_parent,2,open,2,0,0,0 1 2
+2,redeliver_parent,3,close,0,-1,2,1 2
+2,redeliver_parent,4,open,3,1,0,1 2 3
+2,redeliver_parent,5,open,4,1,0,1 2 3 4
+2,redeliver_parent,6,close,3,1,0,2 4
+2,redeliver_parent,7,close,4,1,0,2
+2,redeliver_parent,8,close,2,0,0,
+2,redeliver_parent,9,close,1,0,2,
+3,redeliver_parent,0,open,0,-1,0,0
+3,redeliver_parent,1,open,1,0,0,0 1
+3,redeliver_parent,2,open,2,0,0,0 1 2
+3,redeliver_parent,3,close,0,-1,2,1 2
+3,redeliver_parent,4,open,3,1,0,1 2 3
+3,redeliver_parent,5,open,4,1,0,1 2 3 4
+3,redeliver_parent,6,close,3,1,0,2 4
+3,redeliver_parent,7,close,4,1,0,2
+3,redeliver_parent,8,close,2,0,0,
+3,redeliver_parent,9,close,1,0,2,
+4,redeliver_parent,0,open,0,-1,0,0
+4,redeliver_parent,1,open,1,0,0,0 1
+4,redeliver_parent,2,open,2,0,0,0 1 2
+4,redeliver_parent,3,close,0,-1,2,1 2
+4,redeliver_parent,4,open,3,1,0,1 2 3
+4,redeliver_parent,5,open,4,1,0,1 2 3 4
+4,redeliver_parent,6,close,3,1,0,2 4
+4,redeliver_parent,7,close,4,1,0,2
+4,redeliver_parent,8,close,2,0,0,
+4,redeliver_parent,9,close,1,0,2,
+5,redeliver_parent,0,open,0,-1,0,0
+5,redeliver_parent,1,open,1,0,0,0 1
+5,redeliver_parent,2,open,2,0,0,0 1 2
+5,redeliver_parent,3,close,0,-1,2,1 2
+5,redeliver_parent,4,open,3,1,0,1 2 3
+5,redeliver_parent,5,open,4,1,0,1 2 3 4
+5,redeliver_parent,6,close,3,1,0,2 4
+5,redeliver_parent,7,close,4,1,0,2
+5,redeliver_parent,8,close,2,0,0,
+5,redeliver_parent,9,close,1,0,2,
+6,redeliver_parent,0,open,0,-1,0,0
+6,redeliver_parent,1,open,1,0,0,0 1
+6,redeliver_parent,2,open,2,0,0,0 1 2
+6,redeliver_parent,3,close,0,-1,2,1 2
+6,redeliver_parent,4,open,3,1,0,1 2 3
+6,redeliver_parent,5,open,4,1,0,1 2 3 4
+6,redeliver_parent,6,close,3,1,0,2 4
+6,redeliver_parent,7,close,4,1,0,2
+6,redeliver_parent,8,close,2,0,0,
+6,redeliver_parent,9,close,1,0,2,
+7,redeliver_parent,0,open,0,-1,0,0
+7,redeliver_parent,1,open,1,0,0,0 1
+7,redeliver_parent,2,open,2,0,0,0 1 2
+7,redeliver_parent,3,close,0,-1,2,1 2
+7,redeliver_parent,4,open,3,1,0,1 2 3
+7,redeliver_parent,5,open,4,1,0,1 2 3 4
+7,redeliver_parent,6,close,3,1,0,2 4
+7,redeliver_parent,7,close,4,1,0,2
+7,redeliver_parent,8,close,2,0,0,
+7,redeliver_parent,9,close,1,0,2,
+8,redeliver_parent,0,open,0,-1,0,0
+8,redeliver_parent,1,open,1,0,0,0 1
+8,redeliver_parent,2,open,2,0,0,0 1 2
+8,redeliver_parent,3,close,0,-1,2,1 2
+8,redeliver_parent,4,open,3,1,0,1 2 3
+8,redeliver_parent,5,open,4,1,0,1 2 3 4
+8,redeliver_parent,6,close,3,1,0,2 4
+8,redeliver_parent,7,close,4,1,0,2
+8,redeliver_parent,8,close,2,0,0,
+8,redeliver_parent,9,close,1,0,2,
+9,redeliver_parent,0,open,0,-1,0,0
+9,redeliver_parent,1,open,1,0,0,0 1
+9,redeliver_parent,2,open,2,0,0,0 1 2
+9,redeliver_parent,3,close,0,-1,2,1 2
+9,redeliver_parent,4,open,3,1,0,1 2 3
+9,redeliver_parent,5,open,4,1,0,1 2 3 4
+9,redeliver_parent,6,close,3,1,0,2 4
+9,redeliver_parent,7,close,4,1,0,2
+9,redeliver_parent,8,close,2,0,0,
+9,redeliver_parent,9,close,1,0,2,
+10,redeliver_parent,0,open,0,-1,0,0
+10,redeliver_parent,1,open,1,0,0,0 1
+10,redeliver_parent,2,open,2,0,0,0 1 2
+10,redeliver_parent,3,close,0,-1,2,1 2
+10,redeliver_parent,4,open,3,1,0,1 2 3
+10,redeliver_parent,5,open,4,1,0,1 2 3 4
+10,redeliver_parent,6,close,3,1,0,2 4
+10,redeliver_parent,7,close,4,1,0,2
+10,redeliver_parent,8,close,2,0,0,
+10,redeliver_parent,9,close,1,0,2,
+11,redeliver_parent,0,open,0,-1,0,0
+11,redeliver_parent,1,open,1,0,0,0 1
+11,redeliver_parent,2,open,2,0,0,0 1 2
+11,redeliver_parent,3,close,0,-1,2,1 2
+11,redeliver_parent,4,open,3,1,0,1 2 3
+11,redeliver_parent,5,open,4,1,0,1 2 3 4
+11,redeliver_parent,6,close,3,1,0,2 4
+11,redeliver_parent,7,close,4,1,0,2
+11,redeliver_parent,8,close,2,0,0,
+11,redeliver_parent,9,close,1,0,2,
+12,redeliver_parent,0,open,0,-1,0,0
+12,redeliver_parent,1,open,1,0,0,0 1
+12,redeliver_parent,2,open,2,0,0,0 1 2
+12,redeliver_parent,3,close,0,-1,2,1 2
+12,redeliver_parent,4,open,3,1,0,1 2 3
+12,redeliver_parent,5,open,4,1,0,1 2 3 4
+12,redeliver_parent,6,close,3,1,0,2 4
+12,redeliver_parent,7,close,4,1,0,2
+12,redeliver_parent,8,close,2,0,0,
+12,redeliver_parent,9,close,1,0,2,
+13,redeliver_parent,0,open,0,-1,0,0
+13,redeliver_parent,1,open,1,0,0,0 1
+13,redeliver_parent,2,open,2,0,0,0 1 2
+13,redeliver_parent,3,close,0,-1,2,1 2
+13,redeliver_parent,4,open,3,1,0,1 2 3
+13,redeliver_parent,5,open,4,1,0,1 2 3 4
+13,redeliver_parent,6,close,3,1,0,2 4
+13,redeliver_parent,7,close,4,1,0,2
+13,redeliver_parent,8,close,2,0,0,
+13,redeliver_parent,9,close,1,0,2,
+14,redeliver_parent,0,open,0,-1,0,0
+14,redeliver_parent,1,open,1,0,0,0 1
+14,redeliver_parent,2,open,2,0,0,0 1 2
+14,redeliver_parent,3,close,0,-1,2,1 2
+14,redeliver_parent,4,open,3,1,0,1 2 3
+14,redeliver_parent,5,open,4,1,0,1 2 3 4
+14,redeliver_parent,6,close,3,1,0,2 4
+14,redeliver_parent,7,close,4,1,0,2
+14,redeliver_parent,8,close,2,0,0,
+14,redeliver_parent,9,close,1,0,2,
+15,redeliver_parent,0,open,0,-1,0,0
+15,redeliver_parent,1,open,1,0,0,0 1
+15,redeliver_parent,2,open,2,0,0,0 1 2
+15,redeliver_parent,3,close,0,-1,2,1 2
+15,redeliver_parent,4,open,3,1,0,1 2 3
+15,redeliver_parent,5,open,4,1,0,1 2 3 4
+15,redeliver_parent,6,close,3,1,0,2 4
+15,redeliver_parent,7,close,4,1,0,2
+15,redeliver_parent,8,close,2,0,0,
+15,redeliver_parent,9,close,1,0,2,
+16,redeliver_parent,0,open,0,-1,0,0
+16,redeliver_parent,1,open,1,0,0,0 1
+16,redeliver_parent,2,open,2,0,0,0 1 2
+16,redeliver_parent,3,close,0,-1,2,1 2
+16,redeliver_parent,4,open,3,1,0,1 2 3
+16,redeliver_parent,5,open,4,1,0,1 2 3 4
+16,redeliver_parent,6,close,3,1,0,2 4
+16,redeliver_parent,7,close,4,1,0,2
+16,redeliver_parent,8,close,2,0,0,
+16,redeliver_parent,9,close,1,0,2,
+17,redeliver_parent,0,open,0,-1,0,0
+17,redeliver_parent,1,open,1,0,0,0 1
+17,redeliver_parent,2,open,2,0,0,0 1 2
+17,redeliver_parent,3,close,0,-1,2,1 2
+17,redeliver_parent,4,open,3,1,0,1 2 3
+17,redeliver_parent,5,open,4,1,0,1 2 3 4
+17,redeliver_parent,6,close,3,1,0,2 4
+17,redeliver_parent,7,close,4,1,0,2
+17,redeliver_parent,8,close,2,0,0,
+17,redeliver_parent,9,close,1,0,2,
+18,redeliver_parent,0,open,0,-1,0,0
+18,redeliver_parent,1,open,1,0,0,0 1
+18,redeliver_parent,2,open,2,0,0,0 1 2
+18,redeliver_parent,3,close,0,-1,2,1 2
+18,redeliver_parent,4,open,3,1,0,1 2 3
+18,redeliver_parent,5,open,4,1,0,1 2 3 4
+18,redeliver_parent,6,close,3,1,0,2 4
+18,redeliver_parent,7,close,4,1,0,2
+18,redeliver_parent,8,close,2,0,0,
+18,redeliver_parent,9,close,1,0,2,
+19,redeliver_parent,0,open,0,-1,0,0
+19,redeliver_parent,1,open,1,0,0,0 1
+19,redeliver_parent,2,open,2,0,0,0 1 2
+19,redeliver_parent,3,close,0,-1,2,1 2
+19,redeliver_parent,4,open,3,1,0,1 2 3
+19,redeliver_parent,5,open,4,1,0,1 2 3 4
+19,redeliver_parent,6,close,3,1,0,2 4
+19,redeliver_parent,7,close,4,1,0,2
+19,redeliver_parent,8,close,2,0,0,
+19,redeliver_parent,9,close,1,0,2,

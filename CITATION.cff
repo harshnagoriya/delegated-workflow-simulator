@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Please cite the associated study and identify the exact revision used for replication.
+type: dataset
+title: Synthetic replication data for When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports
+authors:
+- family-names: Nagoriya
+  given-names: Harsh Sanjaykumar
+- family-names: Mallampati
+  given-names: Sushma Chowdary
+version: 1.0.0
+repository-code: https://github.com/harshnagoriya/delegated-workflow-simulator
+keywords:
+- discrete-event simulation
+- termination detection
+- distributed algorithms
+- multi-agent systems
+abstract: Synthetic task reports, reference measurements and a Python simulator for comparing eight workflow completion rules. The experiments vary task structure, reporting delays, losses and retries across
+  1,536 execution schedules.

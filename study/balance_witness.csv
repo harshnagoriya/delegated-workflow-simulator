@@ -1,0 +1,11 @@
+tick,kind,task,parent,sealed_child_count
+0,open,0,-1,0
+2,close,0,-1,2
+2,open,1,0,0
+2,open,2,0,0
+4,open,3,1,0
+4,open,4,1,0
+6,close,3,1,0
+8,close,4,1,0
+20,close,2,0,0
+21,close,1,0,2
