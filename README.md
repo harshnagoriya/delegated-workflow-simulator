@@ -1,10 +1,10 @@
 # Delegated workflow simulator
 
-[**Read the author manuscript**](paper/delegated-public.pdf) · [Study guide](paper/README.md) · [BibTeX](paper/citation.bib)
+[**Read the revised author manuscript**](paper/delegated-public.pdf) · [Study guide](paper/README.md) · [BibTeX](paper/citation.bib) · [DOI](https://doi.org/10.5281/zenodo.25222864)
 
 A supervisor can receive two reports from subtasks before it hears that their parent created them. A simple counter can then reach zero while another worker is still running.
 
-Replication materials for *When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports* by Harsh Sanjaykumar Nagoriya and Sushma Chowdary Mallampati.
+Replication materials for *When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports* by Harsh Sanjaykumar Nagoriya.
 
 ## Try the failure case
 

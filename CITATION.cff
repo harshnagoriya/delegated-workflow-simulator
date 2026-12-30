@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Please cite the associated study and identify the exact revision used for replication.
+message: Please cite the revised author manuscript using the preferred citation and identify the exact dataset revision used for replication.
 type: dataset
 title: Synthetic replication data for When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports
 authors:
@@ -16,3 +16,15 @@ keywords:
 - multi-agent systems
 abstract: Synthetic task reports, reference measurements and a Python simulator for comparing eight workflow completion rules. The experiments vary task structure, reporting delays, losses and retries across
   1,536 execution schedules.
+preferred-citation:
+  type: unpublished
+  title: 'When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports'
+  authors:
+    - family-names: Nagoriya
+      given-names: Harsh Sanjaykumar
+      orcid: https://orcid.org/0000-0002-1300-441X
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25222864
+  url: https://harshnagoriya.dev/research/workflow-completion/
+  notes: Revised author manuscript

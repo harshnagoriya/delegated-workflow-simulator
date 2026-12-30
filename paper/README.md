@@ -1,8 +1,8 @@
 # When Is a Delegated Agent Workflow Finished? Detecting Completion from Delayed Task Reports
 
-Harsh Sanjaykumar Nagoriya and Sushma Chowdary Mallampati
+Harsh Sanjaykumar Nagoriya
 
-[Author manuscript](delegated-public.pdf), 7 pages. The public copy omits the contact footnote. The arXiv submission stamp is a temporary tracking number. This copy does not establish an arXiv announcement or journal publication.
+[Revised author manuscript](delegated-public.pdf), 7 pages · [Repository DOI](https://doi.org/10.5281/zenodo.25222864). The public copy omits the contact footnote.
 
 ## From an early stop to the full simulation
 
